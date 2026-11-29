@@ -18,6 +18,7 @@ export const bulkQuestionsData = [];
 import { loadQuestions_add } from './add_quiz_add.js';
 // import { loadQuestions_kanji } from './add_quiz_kanji.js';
 import { loadQuestions_idiom } from './add_quiz_idiom.js';
+import { loadQuestions_test } from './add_quiz_test.js';
 
 // 配列へ追加を実行する
 // loadQuestions0(bulkQuestionsData);
@@ -31,3 +32,4 @@ import { loadQuestions_idiom } from './add_quiz_idiom.js';
 loadQuestions_add(bulkQuestionsData);
 // loadQuestions_kanji(bulkQuestionsData);
 loadQuestions_idiom(bulkQuestionsData);
+loadQuestions_test(bulkQuestionsData);
