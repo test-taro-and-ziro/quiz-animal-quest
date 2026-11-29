@@ -196,6 +196,8 @@ window.addQuestionFromAdmin = async function() {
 
 // 一括登録関数
 async function addBulkQuestionsFromAdmin() {
+    //const targetQuestions = targetGenre ? bulkQuestionsData.filter(q => q.genre === targetGenre) : bulkQuestionsData;
+    
     if (!confirm(`用意されたクイズ問題（計 ${bulkQuestionsData.length} 問）を一括で追加登録します。よろしいですか？`)) return;
     
     // 🌟 画面全体をロック
