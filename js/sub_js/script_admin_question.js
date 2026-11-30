@@ -11,11 +11,8 @@ import { bulkQuestionsData } from '../quiz_js/add_quiz.js';
 // 3️⃣【クイズ管理】専用プログラム（英単語type ＆ 解説対応版）
 // ==========================================
 async function renderAdminQuestionList() {
-    const tbody = document.getElementById('admin-question-list');
-    if (!tbody) return;
-    tbody.innerHTML = '<tr><td colspan="8">データを読み込み中...</td></tr>';
 
-    try {
+    try {                
         // 💡 1. 共通マスタから学年とジャンルの最新データを両方ロードする
         await loadGradeMaster();
         await loadGenreMaster();
@@ -31,7 +28,6 @@ async function renderAdminQuestionList() {
             });
             newGradeSelect.innerHTML = options;
         }
-        
         const newGenreSelect = document.getElementById('new-q-genre');
         if (newGenreSelect) {
             let options = '<option value="">-- ジャンルを選んでね --</option>';
@@ -42,11 +38,30 @@ async function renderAdminQuestionList() {
             });
             newGenreSelect.innerHTML = options;
         }
-                
+    } catch (e) {
+        console.error(e);
+    }
+
+    // クイズ表示処理
+    changeQuestionList();
+}
+// クイズ表示処理
+async function changeQuestionList(currentQuestionGenre = null) {
+
+    const tbody = document.getElementById('admin-question-list');
+    if (!tbody) return;
+    tbody.innerHTML = '<tr><td colspan="8">データを読み込み中...</td></tr>';
+
+    try {
         // 💡 2. query と limit(100) を使って、安全にクイズデータを100件取得
-        const q = query(collection(db, "questions"), limit(100));
+        let q;
+        if (currentQuestionGenre) {
+            q = query(collection(db, "questions"), where("genre", "==", currentQuestionGenre), limit(100));
+        } else {
+            q = query(collection(db, "questions"), limit(100));
+        }
         const querySnapshot = await getDocs(q);
-        
+
         tbody.innerHTML = '';
         querySnapshot.forEach((docSnap) => {
             const id = docSnap.id; // 自動生成されたID
