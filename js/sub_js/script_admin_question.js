@@ -44,7 +44,7 @@ async function renderAdminQuestionList() {
     
         // フィルタボタン表示
         //zone.innerHTML = '';
-        zone.innerHTML += `<buttononclick="changeQuestionList()">全件</button>`;
+        zone.innerHTML += `<button onclick="changeQuestionList()">全件</button>`;
         genreMasterData.forEach(g => {
             const genre = g.value;
             const label = g.label_junior;
