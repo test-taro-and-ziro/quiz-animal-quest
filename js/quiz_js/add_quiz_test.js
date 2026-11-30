@@ -6,8 +6,6 @@ export function loadQuestions_test(targetArray) {
 
 targetArray.push(...[
 	// { grade: 4, genre: "test", type: "select", text: "図のような三角形があります。図の <u>（あ）</u> の角度は なんでしょう？【triangle_sum】", choices: ["70°", "80°", "60°", "100°"], answer: "70°", explanation: "三角形の<b>内角の和（180°）</b>に関する問題です。<br>60°と50° と（あ）の角度を足すと 180° になります。そのため 180° ー（60° ＋ 50°）で計算すると 70° であることがわかります。" },
-	// { grade: 4, genre: "test", type: "select", text: "図の対角線にある <u>（あ）</u> 角の大きさは 何度かな？【diagonal_angle】", choices: ["70°", "90°", "110°", "180°"], answer: "110°", explanation: "一直線の上に できる 2つの角の大きさを あわせると <b>180°</b> に なるよ。<br>だから 「あ」の角は <b>180° - 70° = 110°</b> だね。" },
-	// { grade: 4, genre: "test", type: "select", text: "図の三角形の <u>（あ）</u> 角の大きさは 何度かな？【triangle_angle】", choices: ["30°", "60°", "90°", "120°"], answer: "60°", explanation: "三角形の 3つの角を あわせると <b>180°</b> に なるよ。<br>この三角形には 90° と 30° が わかっているので、<br><b>180° − 90° − 30° = 60°</b><br>だから 「あ」は <b>60°</b> だね。" },
 ]);
 
 }
