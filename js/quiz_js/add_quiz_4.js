@@ -97,7 +97,12 @@ targetArray.push(...[
     { grade: 4, genre: "japanese", type: "select", text: "話し合いで意見を言うとき、大切なこととして <b>正しいもの</b> はどれかな？", choices: ["理由をそえて話す", "大きな声で話す", "反対意見を言わない", "早く話し終える"], answer: "理由をそえて話す", explanation: "意見には理由をつけると、聞き手にわかりやすくなるよ。" },
     { grade: 4, genre: "japanese", type: "select", text: "話し合いでメモを取るとき、大切なこととして <b>正しいもの</b> はどれかな？", choices: ["全部の言葉をそのまま書く", "大事なところだけを短く書く", "メモを取らずに聞く", "絵をかいてまとめる"], answer: "大事なところだけを短く書く", explanation: "メモは短くまとめると、あとで見やすくなるよ。" },
     { grade: 4, genre: "japanese", type: "select", text: "発表のはじめに言うこととして <b>正しいもの</b> はどれかな？", choices: ["まとめ", "理由", "あいさつ", "質問"], answer: "あいさつ", explanation: "発表は『はじめのあいさつ → 内容 → まとめ』の順で話すよ。その後に質問タイムだね" },
-    { grade: 4, genre: "japanese", type: "select", text: "話し合いで大切な聞き方として <b>正しいもの</b> はどれかな？", choices: ["話の途中で口をはさむ", "最後まで聞く", "反対意見を言わせない", "自分の意見だけを考える"], answer: "最後まで聞く", explanation: "話し合いでは、相手の話をしっかり聞くことが大切だよ。" }
+    { grade: 4, genre: "japanese", type: "select", text: "話し合いで大切な聞き方として <b>正しいもの</b> はどれかな？", choices: ["話の途中で口をはさむ", "最後まで聞く", "反対意見を言わせない", "自分の意見だけを考える"], answer: "最後まで聞く", explanation: "話し合いでは、相手の話をしっかり聞くことが大切だよ。" },
+	// 穴埋め問題
+	{ grade: 4, genre: "japanese", type: "select", text: "「雨は やんで 空が「◯◯◯」 はれた。」<br>◯◯◯ に 入（はい）る 言葉は どれかな？", choices: ["からっと", "じめじめと", "ひっそりと", "がっかりと"], answer: "からっと", explanation: "「からっと」は、空気が かわいて、気持ちよく 晴れている 様子を 表す言葉だよ。" },
+    { grade: 4, genre: "japanese", type: "select", text: "「とても 暑（あつ）くて、あせが「◯◯◯」 出た。」<br>◯◯◯ に 入る 言葉は どれかな？", choices: ["どっと", "そっと", "きっと", "ずっと"], answer: "どっと", explanation: "「どっと」は、たくさんの ものが いちどに 出たり おこったりする 様子を 表す 言葉だよ。" },
+    { grade: 4, genre: "japanese", type: "select", text: "「急に かたを たたかれて、「◯◯◯」 する。」<br>◯◯◯ に 入る 言葉は どれかな？", choices: ["びくっと", "にっこり", "のんびり", "うっかり"], answer: "びくっと", explanation: "「びくっとする」は、急な 出来事（できごと）に おどろいて、思わず 体が 動く 様子を 表す 言葉だよ。" },
+    { grade: 4, genre: "japanese", type: "select", text: "「部屋の かたづけが 終わって、「◯◯◯」 する。」<br>◯◯◯ に 入る 言葉は どれかな？", choices: ["ほっと", "どっと", "がっかり", "ひやひや"], answer: "ほっと", explanation: "「ほっとする」は、心配ごとが なくなり、安心することだよ。" },
 ]);
 // 🟦 【さんすう：math】
 targetArray.push(...[
