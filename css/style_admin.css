@@ -143,3 +143,13 @@ button:hover { background-color: #2b6cb0; }
     padding: 4px 8px;
     cursor: pointer;
 }
+
+// ==========================================
+// クイズマスタ
+// ==========================================
+#question-genre-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 10px;
+}
