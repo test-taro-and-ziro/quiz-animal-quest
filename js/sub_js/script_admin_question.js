@@ -38,20 +38,22 @@ async function renderAdminQuestionList() {
             });
             newGenreSelect.innerHTML = options;
         }
+
+        const zone = document.getElementById('question-genre-buttons');
+        if (!zone) return;
+    
+        // フィルタボタン表示
+        //zone.innerHTML = '';
+        zone.innerHTML += `<buttononclick="changeQuestionList()">全件</button>`;
+        genreMasterData.forEach(g => {
+            const genre = g.value;
+            const label = g.label_junior;
+            zone.innerHTML += `<button onclick="changeQuestionList('${genre}')">${label}</button>`;
+        });
+
     } catch (e) {
         console.error(e);
     }
-    const zone = document.getElementById('question-genre-buttons');
-    if (!zone) return;
-
-    // 全件ボタン
-    //zone.innerHTML = '';
-    zone.innerHTML += `<buttononclick="changeQuestionList()">全件</button>`;
-    genreMasterData.forEach(g => {
-        const genre = g.value;
-        const label = g.label_junior;
-        zone.innerHTML += `<button onclick="changeQuestionList('${genre}')">${label}</button>`;
-    });
     
     // クイズ表示処理
     changeQuestionList();
