@@ -321,6 +321,13 @@ function selectQuest(dungeon) {
         });
         genreContainer.appendChild(bossBtn);
     }
+    // クイズ検証用の問題
+    if (currentUser== "しろう") {
+        const testBtn = document.createElement('button');
+        testBtn.textContent = "テスト";
+        testBtn.addEventListener('click', () => { goToGame("test");});
+        genreContainer.appendChild(testBtn);
+    }
 
     document.getElementById('genre-modal-overlay').style.display = 'flex';
 }
