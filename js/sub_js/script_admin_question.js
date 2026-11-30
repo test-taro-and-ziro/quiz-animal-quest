@@ -305,6 +305,7 @@ async function deleteAllQuestionsFromAdmin() {
 
 // 親ファイルやHTMLへのグローバル公開登録
 window.renderAdminQuestionList = renderAdminQuestionList;
+window.changeQuestionList = changeQuestionList;
 window.saveAdminQuestion = saveAdminQuestion;
 window.deleteAdminQuestion = deleteAdminQuestion;
 window.addQuestionFromAdmin = addQuestionFromAdmin;
