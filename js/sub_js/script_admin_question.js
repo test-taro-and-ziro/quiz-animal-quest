@@ -195,21 +195,20 @@ window.addQuestionFromAdmin = async function() {
 }
 
 // 一括登録関数
-async function addBulkQuestionsFromAdmin() {
-    //const targetQuestions = targetGenre ? bulkQuestionsData.filter(q => q.genre === targetGenre) : bulkQuestionsData;
-    
-    if (!confirm(`用意されたクイズ問題（計 ${bulkQuestionsData.length} 問）を一括で追加登録します。よろしいですか？`)) return;
-    
+async function addBulkQuestionsFromAdmin(targetGenre = null) {
+    // 対象データ指定
+    const targetQuestions = targetGenre ? bulkQuestionsData.filter(q => q.genre === targetGenre) : bulkQuestionsData;
+    // 登録確認
+    if (!confirm(`用意されたクイズ問題（計 ${targetQuestions.length} 問）を一括で追加登録します。よろしいですか？`)) return;
     // 🌟 画面全体をロック
-    showOverlay(`大量のクイズデータを一括登録しています<br>（計 ${bulkQuestionsData.length} 問）`);
+    showOverlay(`大量のクイズデータを一括登録しています<br>（計 ${targetQuestions.length} 問）`);
     
     let successCount = 0;
     let errorCount = 0;
-
     try {
         console.log("一括バルク登録スタート...");
 
-        for (const q of bulkQuestionsData) {
+        for (const q of targetQuestions) {
             await addDoc(collection(db, "questions"), {
                 grade: q.grade,
                 genre: q.genre,
